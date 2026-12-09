@@ -1,0 +1,17 @@
+# Datenstand und Nachbau
+
+Der Spielkalender verwendet einen festen Datenschnappschuss. Der Generator erzeugt 29 vollständige Wochen. Alle sieben Tage kehrt die Mischrunde wieder, auch beim Neustart des Kalenders. Jedes sichtbare Auswahlpaar erscheint höchstens einmal. Die gleichen beiden Beschriftungen sind damit auch bei vertauschter Reihenfolge und anderer Frage ausgeschlossen.
+
+`python3 scripts/content-build.py` erzeugt Kalender, deutschen Textkatalog und Bildzuordnung. `python3 scripts/content-build.py --check` prüft den Nachbau ohne Netzverbindung. `node --test tests/content.test.mjs` prüft alle Fragen und ihre Verweise.
+
+In `content-data.json` enthält jeder Eintrag die Motiv-ID, den Messwert, die Quelle und bei gemischten Paaren die Vergleichsgruppe. Mengen und Bezugsgrößen gehören zur lokalisierten Beschriftung. Die angezeigten Lösungen verwenden die gerundeten Spielwerte.
+
+| Themenfeld | Datengrundlage |
+| --- | --- |
+| Tierwelt | Jones et al., PanTHERIA (2009), Ausgabe nach Wilson & Reeder 2005. Die Artkennung entspricht dem wissenschaftlichen Namen. Tierkörpermaße und Entwicklungszeiten sind gerundete Referenzwerte. Dokumentierte Höchstalter beziehen sich auf die damalige Zusammenstellung. [Metadaten und Originaldatei](https://www.esapubs.org/archive/ecol/E090/184/metadata.htm) |
+| Länder | World Bank, World Development Indicators, Referenzjahr 2023, abgerufen im Dezember 2026. Übernommen und gerundet wurden Bevölkerungszahl, Fläche, Bevölkerungsdichte, Stadtanteil, Waldanteil und Lebenserwartung. Die jeweilige Indikatorseite nennt die Datenlieferanten und Lizenz. [World Development Indicators](https://datatopics.worldbank.org/world-development-indicators/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Alltagsdinge | Münzmaße nach Bundesbank und US Mint. Papierflächen aus metrischen Standardformaten, Blattmassen aus nominell 80 g/m². Spielflächen nach dem Sports Dimensions Guide der Regierung von Western Australia. Küchenmaße verwenden die gerundeten US-Rezeptwerte von NIST. |
+| Weltall | NASA Planetary Fact Sheet (Stand November 2026) und JPL Planetary Satellite Physical Parameters. Für Monde mit mittlerem Radius R und Gravitationsparameter GM ergeben sich Modellfläche = 4πR², Fallbeschleunigung = GM/R² und Fluchtgeschwindigkeit = √(2GM/R). [NASA](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) · [JPL](https://ssd.jpl.nasa.gov/sats/phys_par/) |
+| Obst und Gemüse | USDA Agricultural Research Service, FoodData Central, SR Legacy, April 2018. Nährstoffwerte gelten für 100 g essbaren rohen Anteil. Vorgegebene Vergleichsportionen verwenden die Gewichte aus food_portion.csv. Die Quellen der Fragen verweisen auf den USDA-Datensatz der jeweiligen FDC-ID. [USDA-Datendownload](https://fdc.nal.usda.gov/download-datasets/) |
+| Elemente | PubChem Periodic Table, Dezember 2026. Atomradius bezeichnet den Van-der-Waals-Radius. Ein Würfel von 1 cm³ hat in Gramm den Zahlenwert der Dichte in g/cm³. [PubChem-Datentabelle](https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV) |
+| Flugzeug und Zebras | Das Boeing-Handbuch D6-58325-7, Rev C, PDF-Seite 108, gibt für die 737-800 eine maximale Startmasse von 79.016 kg an. Der San Diego Zoo gibt für adulte Steppenzebras 220–373 kg für Hengste und 273–387 kg für Stuten an. Die Rechenaufgabe setzt pro Tier ausdrücklich 300 kg an. [Boeing](https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf#page=108) · [San Diego Zoo](https://ielc.libguides.com/sdzg/factsheets/plains_zebra) |
