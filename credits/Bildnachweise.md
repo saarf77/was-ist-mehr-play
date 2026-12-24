@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Die Dateien mit dem Präfix `emoji-` stammen aus Noto Emoji v2.047 von Google. Sie wurden von 512 auf 320 Pixel verkleinert. Die beiliegende Apache-Lizenz 2.0 gilt für diese Bildressourcen. [Noto Emoji](https://github.com/googlefonts/noto-emoji/tree/v2.047) · [Lizenz](./LICENSE-Noto.txt)
+Die Dateien mit dem Präfix `emoji-` stammen aus Noto Emoji v2.047 von Google. Die ursprünglichen Bilder wurden von 512 auf 320 Pixel verkleinert. Die neuen Motive verwenden die unveränderten 128-Pixel-Dateien aus demselben Projekt. Die beiliegende Apache-Lizenz 2.0 gilt für diese Bildressourcen. [Noto Emoji](https://github.com/googlefonts/noto-emoji/tree/v2.047) · [Lizenz](./LICENSE-Noto.txt)
 
 Die Länderflaggen mit dem Präfix `flag-` stammen von Flagpedia über FlagCDN und sind gemeinfrei. [Flagpedia](https://flagpedia.net/about)
 
