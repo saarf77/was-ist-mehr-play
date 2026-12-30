@@ -192,3 +192,6 @@ City coordinates and heights © GeoNames, licensed under [CC BY 4.0](https://cre
 - [old_storage](https://www.nist.gov/pml/owm/metric-si-prefixes)
 - [old_queue](https://www.nist.gov/pml/owm/si-units-time)
 - [old_tap](https://www.nist.gov/pml/owm/metric-si-prefixes)
+- [winterMedals26](https://www.olympedia.org/editions/72)
+- [winterGold26](https://www.olympedia.org/editions/72)
+- [scorers26](https://www.tntsports.co.uk/football/world-cup/2026/golden-boot-standings-lionel-messi-erling-haaland-kylian-mbappe-harry-kane-vinicius-junior-denis-undav_sto23312346/story.shtml)
